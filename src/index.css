@@ -5,6 +5,12 @@
   --border: #e5e4e7;
   --accent: #aa3bff;
   --accent-bg: rgb(170 59 255 / 10%);
+  --pink: #ff3d8b;
+  --orange: #ff8a00;
+  --yellow: #ffd60a;
+  --green: #00c48c;
+  --cyan: #00b4d8;
+  --violet: #7b2ff7;
 
   font:
     18px/145% system-ui,
@@ -28,6 +34,12 @@
     --bg: #16171d;
     --border: #2e303a;
     --accent: #c084fc;
+    --pink: #ff6ba8;
+    --orange: #ffa64d;
+    --yellow: #ffe066;
+    --green: #33e0ac;
+    --cyan: #3fd0f0;
+    --violet: #a57bff;
     --accent-bg: rgb(192 132 252 / 15%);
   }
 }
