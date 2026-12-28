@@ -6,6 +6,28 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.17.0] - 2026-12-28
+
+### Added
+
+- Task 2 routing app in `src/lessons/task-2/` built with React Router 8 in data mode
+  (`createBrowserRouter` + `RouterProvider`, no framework features). Pages: news list with a
+  `?q=` search (loader and URL as state), news detail at `/news/:id` (path parameter, preserved
+  query string), About, Help with a form action (`useActionData`, `useNavigation`), a 404 page
+  (splat route) and error elements (`useRouteError`). The navbar is in the root layout with
+  `NavLink`. Theory answers are in code comments
+- Styles for the Task 2 app in `src/lessons/task-2/task-two.module.css`: a card layout for the
+  news list, a pill navbar with the current page highlighted, styled search, form, button and
+  message states, a 404 layout, and keyboard focus rings. Colours come from the theme variables
+- Mock news in `public/mocks/news.json` (ten items), read through a simulated server with a
+  `SMALL_DELAY` of 1500 ms (`src/lessons/task-2/api/mock-server.ts`)
+- `react-router` 8.5.5 dependency
+
+### Changed
+
+- `src/app.tsx` renders `<TaskTwo />` instead of `<TaskOne />`. The Task 1 lessons stay in the
+  code and can be shown again by uncommenting them in `task-one.tsx`
+
 ## [0.16.0] - 2026-12-28
 
 ### Added
