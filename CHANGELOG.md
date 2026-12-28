@@ -6,6 +6,102 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.15.0] - 2026-12-28
+
+### Changed
+
+- Formatter switched from Prettier to Oxfmt 0.84.0 (`oxfmt` devDependency). It keeps the same
+  style: no semicolons, single quotes, 100-character print width
+- `format`, `format:check` scripts and the lint-staged formatting steps run `oxfmt`
+- Ignore patterns for the formatter moved into `.oxfmtrc.json` (`ignorePatterns`)
+
+### Removed
+
+- `prettier` devDependency, `.prettierrc.json` and `.prettierignore`
+
+## [0.14.0] - 2026-12-28
+
+### Added
+
+- `@swc/core` and `@testing-library/dom` as explicit devDependencies. npm used to install these
+  peer dependencies automatically; Yarn does not, and Jest needs both
+
+### Changed
+
+- Package manager switched from npm to Yarn 4.19.0: `packageManager` field in `package.json`,
+  release file in `.yarn/releases/`, `.yarnrc.yml` with `nodeLinker: node-modules`, and
+  `yarn.lock` instead of `package-lock.json`
+- Git hooks, the Playwright web server, scripts, docs and skills use `yarn` instead of `npm run`
+  and `npx`
+- Node.js version check moved from `.npmrc` (`engine-strict`) to a `preinstall` script
+  (`scripts/check-node-version.mjs`), because Yarn does not enforce `engines`
+
+### Removed
+
+- `.npmrc`, replaced by `.yarnrc.yml`
+
+## [0.13.0] - 2026-12-28
+
+### Added
+
+- Automatic import sorting through oxlint with `eslint-plugin-simple-import-sort`, and
+  `import/first` to keep imports at the top of each file. npm also installs `eslint` as the
+  plugin's peer dependency; oxlint remains the only linter
+
+### Changed
+
+- Imports reordered in `src/index.tsx` and `counter-slice.ts`
+- Tests are documented as examples: lessons no longer require them, and e2e is no longer part of
+  the required checks
+
+## [0.12.0] - 2026-12-28
+
+### Added
+
+- `.nvmrc` pinning Node.js 24.24.0 (Node 24 LTS, security release of 2026-12-07)
+- `.npmrc` with `engine-strict=true`, so installs fail on any other Node.js version
+- `docs/skills-and-rules.md`, rules in `.claude/rules/` (lessons, testing, styles) and skills in
+  `.claude/skills/` (`add-lesson`, `verify`, `update-changelog`); only these two `.claude/`
+  folders are tracked by Git
+- Course plan and lesson rules in `CLAUDE.md`: React hooks and Context API first, then Redux
+  Toolkit, RTK Query and Zustand. No lessons are implemented yet
+
+### Changed
+
+- `engines.node` narrowed from a version range to exactly `24.24.0`
+- `@types/node` moved from 26 to 24 to match the pinned runtime
+- README describes the course goal and how to select the Node.js version
+
+## [0.11.0] - 2026-12-28
+
+### Added
+
+- `CLAUDE.md` with project requirements, commands, and conventions
+- `.gitattributes` forcing LF line endings, so `format:check` passes on Windows clones
+- `engines.node` in `package.json`, matching what stylelint and lint-staged require
+
+### Changed
+
+- README covers stylelint, the Node.js requirement, and the HTML template
+
+### Fixed
+
+- `<html lang="en">`, lost in the Rsbuild migration, restored through an HTML template
+  (`src/index.html`)
+
+## [0.10.0] - 2026-12-28
+
+### Added
+
+- Stylelint with `stylelint-config-standard` and a kebab-case `selector-class-pattern`
+  (`.stylelintrc.json`)
+- `lint:css` npm script and stylelint step in lint-staged
+
+### Changed
+
+- `src/index.css` updated to pass the stylelint standard config (modern color notation,
+  lowercase keywords)
+
 ## [0.9.1] - 2026-12-28
 
 ### Fixed
