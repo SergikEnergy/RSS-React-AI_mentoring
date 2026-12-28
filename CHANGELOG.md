@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-28
+
+### Added
+
+- Redux Toolkit store with typed `RootState` and `AppDispatch` (`src/store`)
+- Typed hooks `useAppSelector` and `useAppDispatch` (`src/store/hooks.ts`)
+- Counter feature slice with `increment`, `decrement`, and `incrementByAmount` actions
+- App wired to the store through the react-redux `Provider`
+
+### Changed
+
+- Demo UI replaced by the counter feature
+
+### Removed
+
+- Unused template assets (`hero.png`, `react.svg`, `vite.svg`, `icons.svg`)
+
 ## [0.4.0] - 2026-12-28
 
 ### Added
