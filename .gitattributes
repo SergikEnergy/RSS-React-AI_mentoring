@@ -1,0 +1,2 @@
+# Keep LF in the working tree: oxfmt and the husky shell hooks require it on Windows too
+* text=auto eol=lf

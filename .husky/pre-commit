@@ -1,0 +1,2 @@
+yarn lint-staged
+node scripts/check-kebab-case.mjs

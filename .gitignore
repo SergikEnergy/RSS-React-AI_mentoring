@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+*.local
+
+# Tooling output (shared by oxfmt and oxlint ignores)
+coverage
+playwright-report
+test-results
+.husky/_
+
+# Yarn: commit the release file and the lockfile, ignore the rest
+.yarn/*
+!.yarn/releases
+.pnp.*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.opencode
+# Shared rules and skills are committed, personal Claude settings are not
+.claude/*
+!.claude/rules/
+!.claude/skills/
+.kilo
