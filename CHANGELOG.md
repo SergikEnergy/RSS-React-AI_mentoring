@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-28
+
+### Added
+
+- Prettier with `semi: false`, single quotes, 100-char print width (`.prettierrc.json`, `.prettierignore`)
+- Oxlint rules enforcing arrow functions without an explicit `return`:
+  `arrow-body-style` (`as-needed`), `prefer-arrow-callback`, `func-style` (`expression`)
+- Kebab-case file naming enforced by `unicorn/filename-case`
+- Ignore entries for build, coverage, and test output in `.gitignore`, `.prettierignore`,
+  and `.oxlintrc.json` (`ignorePatterns`)
+- `lint`, `lint:fix`, `format`, `format:check` npm scripts
+
 ## [0.1.0] - 2026-12-28
 
 ### Added
