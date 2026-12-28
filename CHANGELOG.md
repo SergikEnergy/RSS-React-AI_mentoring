@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [0.1.0] - 2026-12-28
+
+### Added
+
+- React 19 + TypeScript 7 project scaffolded with Vite 8 (`react-ts` template)
+- Source files and folders follow kebab-case naming (`app.tsx`, `app.css`)
+- Root component written as an arrow function
