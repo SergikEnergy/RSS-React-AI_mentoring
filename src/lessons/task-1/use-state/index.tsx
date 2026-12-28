@@ -33,6 +33,34 @@ export const UseStateLesson = () => {
       <button type="button" onClick={() => setCount((prev) => prev + 1)}>
         +1 (updater function)
       </button>
+      <h3>Three updates in one click</h3>
+      <p>
+        Each click calls setCount three times. The plain value uses the same `count` from this
+        render every time, so the result is +1. The updater gets the latest pending value each time,
+        so the result is +3.
+      </p>
+      <button
+        type="button"
+        onClick={() => {
+          console.log(`[use-state] plain x3, start = ${count}`)
+          setCount(count + 1)
+          setCount(count + 1)
+          setCount(count + 1)
+        }}
+      >
+        +3 (plain value, result +1)
+      </button>
+      <button
+        type="button"
+        onClick={() => {
+          console.log('[use-state] updater x3')
+          setCount((prev) => prev + 1)
+          setCount((prev) => prev + 1)
+          setCount((prev) => prev + 1)
+        }}
+      >
+        +3 (updater, result +3)
+      </button>
       <button type="button" onClick={() => setCount(0)}>
         reset
       </button>
