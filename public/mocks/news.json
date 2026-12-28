@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "City council approves new bike lanes",
+    "summary": "The council voted to add 12 km of protected bike lanes before the next spring.",
+    "publishedAt": "2026-12-20"
+  },
+  {
+    "id": 2,
+    "title": "Local library extends opening hours",
+    "summary": "From January the library will stay open until 9 p.m. on weekdays.",
+    "publishedAt": "2026-12-21"
+  },
+  {
+    "id": 3,
+    "title": "New solar farm connected to the grid",
+    "summary": "The 40 MW solar farm will supply power to about 12,000 homes.",
+    "publishedAt": "2026-12-22"
+  },
+  {
+    "id": 4,
+    "title": "Researchers map a coral reef in 3D",
+    "summary": "A team used underwater drones to build a detailed model of the reef in one week.",
+    "publishedAt": "2026-12-22"
+  },
+  {
+    "id": 5,
+    "title": "Railway timetable changes next month",
+    "summary": "Three regional lines will run more trains on weekends from February.",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": 6,
+    "title": "Startup releases an open-source map editor",
+    "summary": "The editor runs in the browser and exports maps as plain JSON files.",
+    "publishedAt": "2026-12-23"
+  },
+  {
+    "id": 7,
+    "title": "Winter festival returns to the old town",
+    "summary": "Street music, food stalls and a light show will run for five days.",
+    "publishedAt": "2026-12-24"
+  },
+  {
+    "id": 8,
+    "title": "Schools pilot a four-day week",
+    "summary": "Twenty schools will test shorter weeks and report results in June.",
+    "publishedAt": "2026-12-25"
+  },
+  {
+    "id": 9,
+    "title": "Hospital opens a new children's wing",
+    "summary": "The wing has 60 beds, a play area and a family lounge on every floor.",
+    "publishedAt": "2026-12-26"
+  },
+  {
+    "id": 10,
+    "title": "Developers share tips for faster web apps",
+    "summary": "A conference talk covered code splitting, caching and lazy loading of routes.",
+    "publishedAt": "2026-12-27"
+  }
+]
