@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.8.0] - 2026-12-28
+
+### Added
+
+- Playwright configured for Chromium, booting the Rsbuild dev server (`playwright.config.ts`)
+- End-to-end tests for the counter feature (`tests/e2e/counter.spec.ts`)
+- `e2e` npm script
+
 ## [0.7.0] - 2026-12-28
 
 ### Added

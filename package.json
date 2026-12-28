@@ -1,7 +1,7 @@
 {
   "name": "rss-react-ai-mentoring",
   "private": true,
-  "version": "0.7.0",
+  "version": "0.8.0",
   "type": "module",
   "scripts": {
     "dev": "rsbuild dev",
@@ -13,6 +13,7 @@
     "check:file-names": "node scripts/check-kebab-case.mjs",
     "test": "jest",
     "test:watch": "jest --watch",
+    "e2e": "playwright test",
     "prepare": "husky",
     "preview": "rsbuild preview"
   },
@@ -34,6 +35,7 @@
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
+    "@playwright/test": "^1.66.1",
     "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
     "@swc/jest": "^0.2.39",
