@@ -1,26 +1,50 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "unicorn", "jest", "oxc"],
+  "plugins": ["react", "typescript", "unicorn", "import", "jest", "oxc"],
   "env": {
     "browser": true
   },
-  "ignorePatterns": ["dist", "coverage", "playwright-report", "test-results"],
+  "ignorePatterns": ["dist", "coverage", "playwright-report", "test-results", ".yarn"],
   "rules": {
     "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }],
-    "unicorn/filename-case": ["error", { "case": "kebabCase" }],
+    "react/only-export-components": [
+      "warn",
+      {
+        "allowConstantExport": true
+      }
+    ],
+    "unicorn/filename-case": [
+      "error",
+      {
+        "case": "kebabCase"
+      }
+    ],
     "eslint/prefer-arrow-callback": "error",
     "eslint/arrow-body-style": ["error", "as-needed"],
-    "eslint/func-style": ["error", "expression"]
+    "eslint/func-style": ["error", "expression"],
+    "import/first": "error",
+    "simple-import-sort/imports": [
+      "error",
+      {
+        "groups": [
+          ["^\\u0000(?!.*\\.css$)", "^node:", "^@?\\w", "^", "^\\.", "^\\u0000.*\\.css$", "\\.css$"]
+        ]
+      }
+    ]
   },
   "overrides": [
     {
       "files": ["scripts/**"],
-      "env": { "node": true }
+      "env": {
+        "node": true
+      }
     },
     {
       "files": ["*.config.ts"],
-      "env": { "node": true }
+      "env": {
+        "node": true
+      }
     }
-  ]
+  ],
+  "jsPlugins": ["eslint-plugin-simple-import-sort"]
 }
