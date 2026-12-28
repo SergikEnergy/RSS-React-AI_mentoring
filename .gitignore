@@ -11,11 +11,16 @@ node_modules
 dist
 *.local
 
-# Tooling output (shared by prettier and oxlint ignores)
+# Tooling output (shared by oxfmt and oxlint ignores)
 coverage
 playwright-report
 test-results
 .husky/_
+
+# Yarn: commit the release file and the lockfile, ignore the rest
+.yarn/*
+!.yarn/releases
+.pnp.*
 
 # Editor directories and files
 .vscode/*
@@ -28,5 +33,8 @@ test-results
 *.sln
 *.sw?
 .opencode
-.claude
+# Shared rules and skills are committed, personal Claude settings are not
+.claude/*
+!.claude/rules/
+!.claude/skills/
 .kilo
