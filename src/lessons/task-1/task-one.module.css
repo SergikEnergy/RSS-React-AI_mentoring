@@ -1,0 +1,14 @@
+.task {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.task > h2 {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--pink), var(--violet));
+}

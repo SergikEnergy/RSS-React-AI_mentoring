@@ -6,6 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.16.0] - 2026-12-28
+
+### Added
+
+- Task 1 lessons in `src/lessons/task-1/`, one folder per lesson with `index.tsx` and
+  `index.module.css`: `use-state`, `use-effect` (a Parent and Child tree with mount, update and
+  unmount logs on both levels, and StrictMode notes), `use-context` (children passed as a prop
+  versus rendered inside the provider), `use-ref`, `use-reducer`, `custom-hooks` (`useToggle`),
+  `use-action-state` with `useFormStatus`, `use-api` (`use` with Suspense), and `error-boundary`
+  (an `ErrorBoundary` class). Answers to the theory questions are in code comments
+- `src/lessons/task-1/testing-answers.md` with answers to the testing questions
+- Bright colour variables (`--pink`, `--orange`, `--yellow`, `--green`, `--cyan`, `--violet`) for
+  light and dark themes in `src/index.css`, and a CSS module in each lesson folder that styles its
+  cards, buttons, inputs and lists
+- `TaskOne` component (`src/lessons/task-1/task-one.tsx`) imports every Task 1 lesson and renders
+  each one commented out, so a lesson can be shown by uncommenting its import and JSX line
+
+### Changed
+
+- `src/app.tsx` renders `<TaskOne />` instead of a single demo component. The Redux counter
+  placeholder stays on the page
+- `add-lesson` skill: one folder per lesson (`index.tsx` and `index.module.css`), and one
+  `task-<n>.tsx` component per task that holds the commented-out lessons
+
 ## [0.15.0] - 2026-12-28
 
 ### Changed
