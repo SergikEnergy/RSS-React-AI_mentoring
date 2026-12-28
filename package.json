@@ -3,13 +3,18 @@
   "private": true,
   "version": "0.9.1",
   "type": "module",
+  "engines": {
+    "node": "24.24.0"
+  },
   "scripts": {
+    "preinstall": "node scripts/check-node-version.mjs",
     "dev": "rsbuild dev",
     "build": "tsc -b && rsbuild build",
     "lint": "oxlint .",
     "lint:fix": "oxlint --fix .",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
+    "lint:css": "stylelint \"src/**/*.css\"",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
     "check:file-names": "node scripts/check-kebab-case.mjs",
     "test": "jest",
     "test:watch": "jest --watch",
@@ -20,10 +25,14 @@
   "lint-staged": {
     "*.{js,mjs,cjs,ts,tsx}": [
       "oxlint --fix",
-      "prettier --write"
+      "oxfmt --write"
     ],
-    "*.{css,html,json,md,yml}": [
-      "prettier --write"
+    "*.css": [
+      "stylelint --fix",
+      "oxfmt --write"
+    ],
+    "*.{html,json,md,yml}": [
+      "oxfmt --write"
     ]
   },
   "dependencies": {
@@ -38,20 +47,26 @@
     "@playwright/test": "^1.66.1",
     "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-react": "^2.1.1",
+    "@swc/core": "^1.16.32",
     "@swc/jest": "^0.2.39",
+    "@testing-library/dom": "^10.4.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.19.5",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
     "husky": "^9.1.7",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "lint-staged": "^17.7.1",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
-    "prettier": "^3.10.3",
+    "stylelint": "^18.3.0",
+    "stylelint-config-standard": "^41.1.0",
     "typescript": "~7.1.2"
-  }
+  },
+  "packageManager": "yarn@4.19.0"
 }
