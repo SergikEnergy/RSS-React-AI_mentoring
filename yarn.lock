@@ -4551,7 +4551,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxfmt@npm:0.84.0":
+"oxfmt@npm:^0.84.0":
   version: 0.84.0
   resolution: "oxfmt@npm:0.84.0"
   dependencies:
@@ -5099,7 +5099,7 @@ __metadata:
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
     lint-staged: "npm:^17.7.1"
-    oxfmt: "npm:0.84.0"
+    oxfmt: "npm:^0.84.0"
     oxlint: "npm:^1.98.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
