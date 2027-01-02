@@ -1,8 +1,10 @@
 import { configureStore } from '@reduxjs/toolkit'
+import { setupListeners } from '@reduxjs/toolkit/query'
 import { cartSlice } from '../features/cart/cart-slice'
 import { productsSlice } from '../features/products/products-slice'
 import { selectorDemoSlice } from '../features/selector-demo/selector-demo-slice'
 import { saveCart } from '../lessons/task-3/utils/save-cart'
+import { productsApi } from '../lessons/task-4/rtk-query/products-api'
 
 /*
  * 1.3.5. configureStore turns on Redux DevTools automatically. In the browser extension you can
@@ -26,8 +28,15 @@ export const store = configureStore({
     products: productsSlice.reducer,
     cart: cartSlice.reducer,
     selectorDemo: selectorDemoSlice.reducer,
+    // Task 4: the RTK Query cache lives under its reducerPath
+    [productsApi.reducerPath]: productsApi.reducer,
   },
+  // The RTK Query middleware handles caching, timers and tag invalidation for the API
+  middleware: (getDefaultMiddleware) => getDefaultMiddleware().concat(productsApi.middleware),
 })
+
+// Turns on refetchOnFocus and refetchOnReconnect for RTK Query (Task 4, theory 1.3.2)
+setupListeners(store.dispatch)
 
 /*
  * 13. Cart persistence: store.subscribe runs after every action. The cart is written to

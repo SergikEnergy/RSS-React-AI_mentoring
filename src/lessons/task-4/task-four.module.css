@@ -1,0 +1,27 @@
+.task {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.task > h2 {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--pink), var(--violet));
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (width <= 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
