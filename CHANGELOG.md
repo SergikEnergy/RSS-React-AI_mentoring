@@ -6,6 +6,30 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.19.0] - 2027-01-02
+
+### Added
+
+- Zustand version of the Task 3 mini-shop in `src/lessons/task-3/zustand/` (`zustand` 5 added as a
+  dependency). Same UI and behaviour as the Redux version: stores in `zustand/store/` (products
+  with an async action, cart with `persist` and `partialize`), components in `zustand/shop/` using
+  `useShallow` for the cart items and `useMemo` for derived totals. The theme stays in Context.
+  Show it by uncommenting the import and `<TaskThreeZustand />` in `task-three.tsx`
+- Redux selector lesson in `src/lessons/task-3/selector-demo/`: three panels read the same data
+  (a selector without an equality function, with `shallowEqual`, and with a `createSelector`
+  memoized object). Each panel logs its renders to the console. The demo slice is in
+  `src/features/selector-demo/`
+- Theory sheets in `docs/task-3/`: `state-management-basics.md` (kinds of state, Flux flow, Redux
+  principles, immutability, caching, memoization, Context vs store),
+  `redux-toolkit-vs-zustand.md` (pros, cons, comparison table, recommendation) and
+  `selectors-and-equality.md` (`shallowEqual`, `createSelector`, the `selectors` field of
+  `createSlice`, `useShallow`)
+
+### Removed
+
+- The counter placeholder: `src/features/counter/`, its Jest test, its Playwright spec
+  (`tests/e2e/counter.spec.ts`), its store entry and its commented-out import in `app.tsx`
+
 ## [0.18.0] - 2027-01-02
 
 ### Added

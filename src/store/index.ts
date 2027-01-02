@@ -1,7 +1,7 @@
 import { configureStore } from '@reduxjs/toolkit'
 import { cartSlice } from '../features/cart/cart-slice'
-import { counterReducer } from '../features/counter/counter-slice'
 import { productsSlice } from '../features/products/products-slice'
+import { selectorDemoSlice } from '../features/selector-demo/selector-demo-slice'
 import { saveCart } from '../lessons/task-3/utils/save-cart'
 
 /*
@@ -23,9 +23,9 @@ import { saveCart } from '../lessons/task-3/utils/save-cart'
  */
 export const store = configureStore({
   reducer: {
-    counter: counterReducer,
     products: productsSlice.reducer,
     cart: cartSlice.reducer,
+    selectorDemo: selectorDemoSlice.reducer,
   },
 })
 

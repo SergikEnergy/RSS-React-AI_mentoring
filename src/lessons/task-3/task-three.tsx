@@ -1,3 +1,6 @@
+// Uncomment the import and the <TaskThreeZustand /> line below to show the Zustand version instead.
+// import { TaskThreeZustand } from './zustand/task-three-zustand'
+import { SelectorDemo } from './selector-demo'
 import { CartPanel } from './shop/cart-panel'
 import { ProductList } from './shop/product-list'
 import { ThemeProvider } from './theme/theme-provider'
@@ -30,6 +33,8 @@ export const TaskThree = () => (
         <ProductList />
         <CartPanel />
       </div>
+      <SelectorDemo />
+      {/* <TaskThreeZustand /> */}
     </ThemeProvider>
   </section>
 )

@@ -58,7 +58,7 @@ src/
   index.html         HTML template
   index.tsx          app entry (mounted to #root)
   store/             redux store and typed hooks
-  features/counter/  counter feature (slice, component, unit tests)
+  features/          redux slices and selectors (cart, products)
   test/              jest setup (jest-dom matchers)
 tests/e2e/           playwright specs
 scripts/             kebab-case guard and jest asset mocks
