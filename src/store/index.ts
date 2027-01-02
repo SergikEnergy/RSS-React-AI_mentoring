@@ -1,10 +1,46 @@
 import { configureStore } from '@reduxjs/toolkit'
+import { cartSlice } from '../features/cart/cart-slice'
 import { counterReducer } from '../features/counter/counter-slice'
+import { productsSlice } from '../features/products/products-slice'
+import { saveCart } from '../lessons/task-3/utils/save-cart'
 
+/*
+ * 1.3.5. configureStore turns on Redux DevTools automatically. In the browser extension you can
+ * see every action and the state after it (action history), and jump back and forth in time.
+ *
+ * 1.3.3. RootState is the type of the whole state and AppDispatch the type of dispatch. Both are
+ * read from the store, so they update when a slice is added. The typed hooks in hooks.ts use them.
+ *
+ * 1.4 (not used in this task, for comparison). A Zustand store is created with create(), with no
+ * provider. Its set() merges the changes into the old state, and a selector picks what a
+ * component needs. Zustand needs no Provider, so it is simpler to set up. Redux has more
+ * boilerplate, but it is the standard for large apps with many slices and built-in devtools.
+ *
+ * 6. Why Redux Toolkit here: it is already installed, so no dependency is added. RTK Query (Task 4)
+ * ships in the same package, which keeps the query layer consistent with the store. Zustand would
+ * be a separate library with a different API, which is a fair choice too. The decision is recorded
+ * in CHANGELOG.md.
+ */
 export const store = configureStore({
   reducer: {
     counter: counterReducer,
+    products: productsSlice.reducer,
+    cart: cartSlice.reducer,
   },
+})
+
+/*
+ * 13. Cart persistence: store.subscribe runs after every action. The cart is written to
+ * localStorage only when the cart object itself has changed. Actions for other slices, such as
+ * loading products, do not cause a write. (The persist middleware would do the same job.)
+ */
+let savedCart = store.getState().cart
+store.subscribe(() => {
+  const cart = store.getState().cart
+  if (cart !== savedCart) {
+    savedCart = cart
+    saveCart(cart)
+  }
 })
 
 export type RootState = ReturnType<typeof store.getState>

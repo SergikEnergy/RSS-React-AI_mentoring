@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ceramic mug",
+    "description": "Matte white mug, 350 ml, dishwasher safe.",
+    "priceCents": 1299
+  },
+  {
+    "id": 2,
+    "name": "Canvas tote bag",
+    "description": "Heavy cotton tote with a long strap.",
+    "priceCents": 850
+  },
+  {
+    "id": 3,
+    "name": "Desk plant",
+    "description": "Small pothos in a self-watering pot.",
+    "priceCents": 2450
+  },
+  {
+    "id": 4,
+    "name": "Notebook",
+    "description": "A5 dotted pages, hard cover, 120 sheets.",
+    "priceCents": 499
+  },
+  {
+    "id": 5,
+    "name": "Wireless mouse",
+    "description": "Quiet clicks, two-year battery life.",
+    "priceCents": 1995
+  },
+  {
+    "id": 6,
+    "name": "Steel water bottle",
+    "description": "Keeps drinks cold for 24 hours. 750 ml.",
+    "priceCents": 1850
+  },
+  {
+    "id": 7,
+    "name": "Desk lamp",
+    "description": "LED lamp with three brightness levels.",
+    "priceCents": 3499
+  },
+  {
+    "id": 8,
+    "name": "Pen set",
+    "description": "Set of five gel pens in assorted colours.",
+    "priceCents": 725
+  }
+]

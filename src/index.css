@@ -27,8 +27,13 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/*
+ * Dark colours. They apply when the OS is dark and the user has not chosen a theme, or when the
+ * user picked dark (data-theme set by the Task 3 ThemeProvider). The two blocks repeat the same
+ * variables on purpose: CSS cannot share them between a media query and an attribute selector.
+ */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --text: #9ca3af;
     --text-h: #f3f4f6;
     --bg: #16171d;
@@ -42,6 +47,27 @@
     --violet: #a57bff;
     --accent-bg: rgb(192 132 252 / 15%);
   }
+}
+
+:root[data-theme='dark'] {
+  --text: #9ca3af;
+  --text-h: #f3f4f6;
+  --bg: #16171d;
+  --border: #2e303a;
+  --accent: #c084fc;
+  --pink: #ff6ba8;
+  --orange: #ffa64d;
+  --yellow: #ffe066;
+  --green: #33e0ac;
+  --cyan: #3fd0f0;
+  --violet: #a57bff;
+  --accent-bg: rgb(192 132 252 / 15%);
+
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
 }
 
 body {

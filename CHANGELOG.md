@@ -6,6 +6,40 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.18.0] - 2027-01-02
+
+### Added
+
+- Task 3 mini-shop in `src/lessons/task-3/`: a product list loaded from a fake API (mock JSON in
+  `public/mocks/products.json`, `SMALL_DELAY` of 1000 ms), a cart with add, decrease, remove and
+  total, and a theme toggle. Theory answers are in code comments
+- Products slice (`src/features/products/`) with a `createAsyncThunk` and the pending, fulfilled and
+  rejected states; cart slice (`src/features/cart/`) with the cart stored as an object keyed by
+  product id; memoized selectors for lines, count and total. Prices are integer cents
+- Cart persistence in `localStorage` with a version number, validation of every saved line, and an
+  empty cart on any error (`utils/load-cart.ts`, `utils/save-cart.ts`)
+- `ThemeProvider`, `useTheme` and `ThemeToggle` (Context API). The theme starts from the saved
+  choice, or from `prefers-color-scheme` when nothing is saved, and is set as `data-theme` on
+  `<html>`
+- Unit tests for the utilities `format-price`, `load-cart`, `save-cart` and `get-initial-theme`
+- Rule `.claude/rules/code-style.md` for the project structure
+
+### Changed
+
+- `src/app.tsx` renders `<TaskThree />`. The Task 1 and Task 2 components are kept and can be
+  shown again by uncommenting them
+- `src/store/index.ts` registers the `products` and `cart` slices and saves the cart after each
+  change
+- `src/index.css` applies the dark colours also with `data-theme='dark'`, so a chosen theme
+  overrides the system setting
+
+### Decisions
+
+- State library: Redux Toolkit, which is already installed, so no dependency was added. Zustand
+  stays approved for its own lesson
+- Theme in Context, cart in the store: the theme is one small value read by few components. The
+  cart changes often and is read in parts, so selectors avoid re-rendering unrelated components
+
 ## [0.17.0] - 2026-12-28
 
 ### Added
