@@ -4,17 +4,17 @@
 // import { UseActionStateLesson } from './use-action-state'
 // import { UseApiLesson } from './use-api'
 // import { UseContextLesson } from './use-context'
-// import { UseEffectLesson } from './use-effect'
+import { UseEffectLesson } from './use-effect'
 // import { UseReducerLesson } from './use-reducer'
 // import { UseRefLesson } from './use-ref'
-import { UseStateLesson } from './use-state'
+// import { UseStateLesson } from './use-state'
 import styles from './task-one.module.css'
 
 export const TaskOne = () => (
   <section className={styles.task}>
     <h2>Task 1</h2>
-    <UseStateLesson />
-    {/* <UseEffectLesson /> */}
+    {/* <UseStateLesson /> */}
+    <UseEffectLesson />
     {/* <UseContextLesson /> */}
     {/* <UseRefLesson /> */}
     {/* <UseReducerLesson /> */}

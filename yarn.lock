@@ -5144,6 +5144,7 @@ __metadata:
     stylelint: "npm:^18.3.0"
     stylelint-config-standard: "npm:^41.1.0"
     typescript: "npm:~7.1.2"
+    zustand: "npm:^5.1.1"
   languageName: unknown
   linkType: soft
 
@@ -6034,5 +6035,26 @@ __metadata:
   version: 0.1.0
   resolution: "yocto-queue@npm:0.1.0"
   checksum: 10c0/dceb44c28578b31641e13695d200d34ec4ab3966a5729814d5445b194933c096b7ced71494ce53a0e8820685d1d010df8b2422e5bf2cdea7e469d97ffbea306f
+  languageName: node
+  linkType: hard
+
+"zustand@npm:^5.1.1":
+  version: 5.1.1
+  resolution: "zustand@npm:5.1.1"
+  peerDependencies:
+    "@types/react": ">=18.0.0"
+    immer: ">=9.0.6"
+    react: ">=18.0.0"
+    use-sync-external-store: ">=1.2.0"
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    immer:
+      optional: true
+    react:
+      optional: true
+    use-sync-external-store:
+      optional: true
+  checksum: 10c0/6026a58603991e285957d1f9c3c5dbd114db2c80b6c6f18c22c0c28714b4055afe047493423b01f857e67bce32637c0d8d7bec75ad36c559c1b9dafa8114892f
   languageName: node
   linkType: hard

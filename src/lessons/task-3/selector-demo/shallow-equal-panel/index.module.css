@@ -1,0 +1,10 @@
+.panel {
+  padding: 0.6rem 0.8rem;
+  border: 1px dashed var(--accent);
+  border-radius: 8px;
+}
+
+.renders {
+  font-size: 0.85rem;
+  color: var(--text);
+}

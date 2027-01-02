@@ -8,8 +8,8 @@ A mentoring project for a React course. Students learn React hooks, the Context 
 managers by opening one small example at a time. Keep code simple and readable, because students
 read it.
 
-The `init` branch only sets up the environment. Lessons are built on later branches. The Redux
-counter in `src/features/counter` is a placeholder that proves the toolchain works.
+The `init` branch only sets up the environment. Lessons are built on later branches. The counter
+placeholder was removed once the lessons started.
 
 ## Course plan
 
@@ -84,7 +84,7 @@ yarn test:watch
 yarn e2e              # playwright
 ```
 
-A single test: `yarn test -- counter` or `yarn e2e -- -g "by amount"`.
+A single test: `yarn test -- format-price`.
 
 On a fresh machine, run `yarn playwright install chromium` before the first e2e run.
 

@@ -1,0 +1,40 @@
+.task {
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.task > h2 {
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  color: #fff;
+  background: linear-gradient(90deg, var(--pink), var(--violet));
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.topbar h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (width <= 640px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
