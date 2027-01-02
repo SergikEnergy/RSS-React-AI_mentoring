@@ -6,6 +6,29 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.20.0] - 2027-01-02
+
+### Added
+
+- Task 4 data queries in `src/lessons/task-4/`: the same product list loaded with RTK Query
+  (`rtk-query/`, in the Redux store) and with TanStack Query plus Zustand (`tanstack/` and
+  `zustand/`). Both demos show how to avoid unnecessary requests: a fresh cache is not refetched on
+  mount, "Refresh if older than 30 s" skips the network while data is fresh, "Sell one" updates the
+  cached stock without a refetch, and structural sharing keeps the same reference when a refetch
+  returns the same data. "Invalidate lists" and "Refresh (always)" show the explicit refetch paths.
+  Every real network request logs a `[task-4]` line to the console
+- Fake API for Task 4 in `src/lessons/task-4/api/` (in-memory products with a category and stock,
+  `REQUEST_DELAY` of 800 ms)
+- `@tanstack/react-query` 5 added as a dependency for the TanStack Query demo, as requested in
+  `docs/TASK4.md`
+
+### Changed
+
+- `src/store/index.ts` registers the RTK Query API (`productsApi`) with its reducer and middleware,
+  and calls `setupListeners` for refetch on focus and reconnect
+- `src/app.tsx` renders `<TaskFour />`. Task 1, Task 2 and Task 3 are kept and can be shown again
+  by uncommenting them
+
 ## [0.19.0] - 2027-01-02
 
 ### Added
