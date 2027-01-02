@@ -17,7 +17,7 @@ import styles from './index.module.css'
  */
 
 export const UseStateLesson = () => {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(() => 0)
 
   // Runs on every render. In StrictMode (development) React renders twice, so you may see
   // this line twice for one click. Production renders once.
@@ -54,7 +54,7 @@ export const UseStateLesson = () => {
         type="button"
         onClick={() => {
           console.log('[use-state] updater x3')
-          setCount((prev) => prev + 1)
+          setCount((prevCount) => prevCount + 1)
           setCount((prev) => prev + 1)
           setCount((prev) => prev + 1)
         }}
