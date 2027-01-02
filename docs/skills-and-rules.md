@@ -10,11 +10,12 @@ These rules and skills are a starting base, kept short on purpose. Extend them a
 
 ## Rules
 
-| Rule                                   | Applies to                 |
-| -------------------------------------- | -------------------------- |
-| [lessons](../.claude/rules/lessons.md) | `src/lessons/**`           |
-| [testing](../.claude/rules/testing.md) | unit tests and `tests/e2e` |
-| [styles](../.claude/rules/styles.md)   | CSS files                  |
+| Rule                                         | Applies to                 |
+| -------------------------------------------- | -------------------------- |
+| [code style](../.claude/rules/code-style.md) | `src/**`                   |
+| [lessons](../.claude/rules/lessons.md)       | `src/lessons/**`           |
+| [testing](../.claude/rules/testing.md)       | unit tests and `tests/e2e` |
+| [styles](../.claude/rules/styles.md)         | CSS files                  |
 
 Claude Code loads a rule when it works on a file matching the rule's `paths`.
 
